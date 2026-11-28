@@ -1,0 +1,114 @@
+[
+ {
+  "id": "I",
+  "name": "Central West Bay",
+  "bay": "West Bay",
+  "lat": 14.4,
+  "lng": 121.2
+ },
+ {
+  "id": "II",
+  "name": "East Bay",
+  "bay": "East Bay",
+  "lat": 14.33,
+  "lng": 121.38
+ },
+ {
+  "id": "IV",
+  "name": "Central Bay",
+  "bay": "Central Bay",
+  "lat": 14.4,
+  "lng": 121.31
+ },
+ {
+  "id": "V",
+  "name": "Northern West Bay",
+  "bay": "West Bay",
+  "lat": 14.5,
+  "lng": 121.14
+ },
+ {
+  "id": "VIII",
+  "name": "South Bay",
+  "bay": "South Bay",
+  "lat": 14.28,
+  "lng": 121.28
+ },
+ {
+  "id": "XIII",
+  "name": "Taytay",
+  "bay": "West Bay",
+  "lat": 14.51,
+  "lng": 121.11
+ },
+ {
+  "id": "XV",
+  "name": "San Pedro (West Bay)",
+  "bay": "West Bay",
+  "lat": 14.34,
+  "lng": 121.1
+ },
+ {
+  "id": "XVI",
+  "name": "Sta. Rosa (West Bay)",
+  "bay": "West Bay",
+  "lat": 14.3,
+  "lng": 121.15
+ },
+ {
+  "id": "XVII",
+  "name": "Fish Sanctuary (Central Bay)",
+  "bay": "Central Bay",
+  "lat": 14.34,
+  "lng": 121.3
+ },
+ {
+  "id": "XVIII",
+  "name": "Pagsanjan (East Bay)",
+  "bay": "East Bay",
+  "lat": 14.3,
+  "lng": 121.43
+ },
+ {
+  "id": "XIX",
+  "name": "Muntinlupa",
+  "bay": "West Bay",
+  "lat": 14.39,
+  "lng": 121.07
+ },
+ {
+  "id": "XX",
+  "name": "GEMS",
+  "bay": "Central Bay",
+  "lat": 14.43,
+  "lng": 121.23
+ },
+ {
+  "id": "XXI",
+  "name": "Cardona (Talim)",
+  "bay": "Central Bay",
+  "lat": 14.37,
+  "lng": 121.34
+ },
+ {
+  "id": "XXII",
+  "name": "Jala-jala",
+  "bay": "Central Bay",
+  "lat": 14.31,
+  "lng": 121.31
+ },
+ {
+  "id": "XXIII",
+  "name": "Lumban",
+  "bay": "East Bay",
+  "lat": 14.3,
+  "lng": 121.47
+ },
+ {
+  "id": "XXIV",
+  "name": "Cardona (North Central Bay)",
+  "bay": "Central Bay",
+  "lat": 14.46,
+  "lng": 121.3
+ }
+]

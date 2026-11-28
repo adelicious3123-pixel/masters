@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laguna Lake Water Quality – Home</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><h1>Laguna Lake water quality</h1>
+    <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a> <a href="map.html">Map</a></nav></div>
+</header>
+<main class="home">
+
+<div class="hero">
+  <h2>How clean is Laguna Lake, station by station?</h2>
+  <p>This site turns the Laguna Lake Development Authority's (LLDA) quarterly water quality reports into an interactive map. Pick a quarter and a parameter, see which monitoring stations meet the government's water quality classes, and follow each station's trend over time.</p>
+  <a class="btn" href="map.html">Open the map</a>
+  <ul class="facts" aria-label="Data coverage">
+    <li><b>10 quarters</b>Jan 2024 – Jun 2026</li>
+    <li><b>16 lake stations</b>15 in 2024</li>
+    <li><b>8 parameters</b>per station, per month</li>
+  </ul>
+</div>
+
+<div class="band"><section aria-labelledby="hAbout">
+  <h3 id="hAbout">About this project</h3>
+  <p>Laguna de Bay is the largest lake in the Philippines. LLDA is the agency that regulates and monitors it. Each quarter LLDA publishes a PDF report of lab results, but the numbers sit inside tables that are hard to compare. This project is a class activity that moves those tables into JSON files (one per quarter) and shows them on a Leaflet map with Chart.js trend charts.</p>
+  <p>It is a learning project, not an official LLDA product. For official figures, use the original reports.</p>
+</section></div>
+
+<section aria-labelledby="hData">
+  <h3 id="hData">Where the data comes from</h3>
+  <p>The values are transcribed from the <em>LLDA Quarterly Water Quality Monitoring Report: Laguna Lake and Tributary Rivers</em>, downloaded from <a href="https://llda.gov.ph">llda.gov.ph</a>. The reports are prepared by LLDA's Environmental Laboratory and Research Division under the Resource Management and Development Department. They list one lab result per station, per parameter, per month.</p>
+  <p>There is no public LLDA data API, so the numbers were read from the report tables and saved as JSON. Some report pages are scans, so a few values may contain reading errors. Check anything important against the PDF.</p>
+</section>
+
+<div class="band"><section aria-labelledby="hMon">
+  <h3 id="hMon">What is being monitored</h3>
+  <p>LLDA samples water monthly at fixed stations and reports results for two groups:</p>
+  <ul>
+    <li><strong>Lake stations</strong> (Roman numerals I–XXIV) are spread across the West Bay, Central Bay, East Bay and South Bay. This map shows them.</li>
+    <li><strong>Tributary river stations</strong> (numbers 1–30) sit on the rivers that flow into the lake. The reports include them, but this map does not show them yet.</li>
+  </ul>
+  <p>Sampling is sometimes skipped, for example when a site is covered by water hyacinth, too shallow, or when equipment such as the pH meter is unavailable. The map shows these as "no data".</p>
+</section></div>
+
+<section aria-labelledby="hParam">
+  <h3 id="hParam">The water parameters</h3>
+  <p>Each station is checked for the eight parameters below. Together they show oxygen levels, pollution from waste, nutrients, and bacteria.</p>
+  <div class="cards">
+    <article class="card"><h4>Dissolved oxygen (DO)</h4><p>The oxygen dissolved in the water. Fish and other aquatic life need it to breathe.</p><p class="good">mg/L · Higher is better. Classes A–C need at least 5.</p></article>
+    <article class="card"><h4>pH</h4><p>How acidic or alkaline the water is. 7 is neutral. Values that are too high or too low stress fish and change how other pollutants behave.</p><p class="good">units · Classes A–B: 6.5 to 8.5</p></article>
+    <article class="card"><h4>Biochemical oxygen demand (BOD)</h4><p>How much oxygen microbes use up breaking down organic matter such as sewage and food waste. A high BOD signals organic pollution that can starve the water of oxygen.</p><p class="good">mg/L · Lower is better.</p></article>
+    <article class="card"><h4>Ammonia</h4><p>Comes from sewage, animal waste and fertilizer. It is toxic to fish at higher levels.</p><p class="good">mg/L · Lower is better. Classes A–C: up to 0.06</p></article>
+    <article class="card"><h4>Nitrate</h4><p>A nutrient from fertilizer, wastewater and runoff. Too much feeds algae growth.</p><p class="good">mg/L · Lower is better.</p></article>
+    <article class="card"><h4>Phosphate</h4><p>A nutrient from detergents, sewage and runoff. It is a main driver of algal blooms, which can use up oxygen when they die and decay.</p><p class="good">mg/L · Lower is better. Classes A–C: up to 0.025</p></article>
+    <article class="card"><h4>Total suspended solids (TSS)</h4><p>Particles floating in the water, such as silt, plankton and waste. They cloud the water, block sunlight and can carry pollutants.</p><p class="good">mg/L · Lower is better.</p></article>
+    <article class="card"><h4>Fecal coliform</h4><p>Bacteria found in human and animal waste. They show how much sewage reaches the water and signal possible health risk. Reported as a geometric mean.</p><p class="good">MPN/100 mL · Lower is better. Class A: under 50</p></article>
+  </div>
+</section>
+
+<div class="band"><section aria-labelledby="hWhy">
+  <h3 id="hWhy">Why monitoring water quality matters</h3>
+  <ul>
+    <li><strong>People depend on the lake.</strong> Fishing, aquaculture, farming and many communities around the lake rely on it.</li>
+    <li><strong>The lake receives waste.</strong> Households, industries and farms in the surrounding cities and provinces drain toward it, directly or through rivers.</li>
+    <li><strong>Problems are easier to fix when caught early.</strong> Regular measurements show whether conditions are improving or getting worse.</li>
+    <li><strong>It shows where to act.</strong> The reports repeatedly find the poorest quality around the West Bay and its rivers, which tells agencies where cleanup and enforcement matter most.</li>
+    <li><strong>It holds everyone accountable.</strong> Public data lets residents, students and local governments check progress for themselves.</li>
+  </ul>
+</section></div>
+
+<section aria-labelledby="hClass">
+  <h3 id="hClass">What is a DENR class?</h3>
+  <p>The Department of Environment and Natural Resources (DENR) sets Water Quality Guidelines that sort fresh surface waters into classes by their best use. LLDA's reports compare every result to the limits in DENR Administrative Orders 2016-08 and 2021-19. The reports use Classes A to D, and Class C is the benchmark they most often cite for the lake. A better class means cleaner water and more uses.</p>
+  <div class="uses" role="list">
+    <span class="pin cA" role="listitem">A</span><span>Water that can be used for public water supply with conventional treatment (summary).</span>
+    <span class="pin cB" role="listitem">B</span><span>Recreation such as swimming and bathing (summary).</span>
+    <span class="pin cC" role="listitem">C</span><span>Fisheries and fish growth, boating, and some industrial water supply (summary).</span>
+    <span class="pin cD" role="listitem">D</span><span>Irrigation, livestock watering and other limited uses (summary).</span>
+    <span class="pin cF" role="listitem">F</span><span>"Failed": the result is worse than the Class D limit.</span>
+  </div>
+  <p>These are short summaries. Read the DENR orders for the full definitions.</p>
+
+  <h4>Limits used on the map</h4>
+  <div class="scroll"><table class="classes">
+    <thead><tr><th>Parameter</th><th class="cA">Class A</th><th class="cB">Class B</th><th class="cC">Class C</th><th class="cD">Class D</th><th class="cF">Failed</th></tr></thead>
+    <tbody>
+      <tr><td>Dissolved oxygen (mg/L)</td><td colspan="3" class="cAC">5 or more</td><td>more than 2 to under 5</td><td>under 2</td></tr>
+      <tr><td>pH</td><td colspan="2" class="cAB">6.5 – 8.5</td><td>6.5 – 9.0</td><td>6.0 – 9.0</td><td>under 6 or over 9</td></tr>
+      <tr><td>BOD (mg/L)</td><td>up to 3</td><td>up to 5</td><td>up to 7</td><td>up to 15</td><td>over 15</td></tr>
+      <tr><td>Ammonia (mg/L)</td><td colspan="3" class="cAC">up to 0.06</td><td>up to 0.3</td><td>over 0.3</td></tr>
+      <tr><td>Nitrate (mg/L)</td><td colspan="3" class="cAC">up to 7</td><td>up to 15</td><td>over 15</td></tr>
+      <tr><td>Phosphate (mg/L)</td><td colspan="3" class="cAC">up to 0.025</td><td>up to 0.05</td><td>over 0.05</td></tr>
+      <tr><td>TSS (mg/L)</td><td>up to 50</td><td>up to 65</td><td>up to 80</td><td>up to 110</td><td>over 110</td></tr>
+      <tr><td>Fecal coliform (MPN/100 mL)</td><td>under 50</td><td>up to 100</td><td>up to 200</td><td>up to 400</td><td>over 400</td></tr>
+    </tbody></table></div>
+  <p>Where the guidelines give one limit for Classes A–C together (a blended cell above), the map shows the marker as "A–C", and on pH as "A–B". The limits follow the legends printed in the LLDA reports.</p>
+  <p><a class="btn" href="map.html">Explore the map</a></p>
+</section>
+</main>
+<footer>Data: LLDA Quarterly Water Quality Monitoring Reports, transcribed to JSON for a class project. Not an official LLDA product.</footer>
+</body>
+</html>

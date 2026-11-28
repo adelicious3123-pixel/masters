@@ -1,0 +1,64 @@
+/* Palette: lake teal ink, pale water background, and class colours reused by the JS */
+:root{--ink:#10303a;--muted:#4f6a73;--bg:#eef4f5;--panel:#fff;--line:#cfdde0;--accent:#0b6e8a}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg);display:flex;flex-direction:column;min-height:100vh}
+header{display:flex;flex-wrap:wrap;gap:.75rem 2rem;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:var(--ink);color:#fff}
+h1{margin:0;font-size:1.3rem;font-weight:600}
+h2{font-size:1rem;margin:0 0 .5rem}h3{margin:.25rem 0}
+.controls{display:flex;flex-wrap:wrap;gap:.75rem}
+.controls label{display:flex;flex-direction:column;font-size:.8rem;gap:2px}
+select{font:inherit;padding:.3rem .5rem;border-radius:4px;border:1px solid var(--line);min-width:9rem}
+main{flex:1;display:grid;grid-template-columns:1fr 380px;min-height:0}
+#map{min-height:520px;height:100%}
+aside{overflow-y:auto;max-height:calc(100vh - 110px);padding:1rem;display:grid;gap:1rem;align-content:start;background:var(--panel);border-left:1px solid var(--line)}
+.legend,.stations{list-style:none;margin:0;padding:0}
+.legend li{display:flex;align-items:center;gap:.5rem;padding:2px 0}
+.swatch{width:1.4rem;height:1.4rem;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #0004;flex:none}
+.stations{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.stations button{width:100%;text-align:left;font:inherit;font-size:.85rem;padding:.3rem .5rem;border:1px solid var(--line);background:#fff;border-radius:4px;cursor:pointer;display:flex;gap:.4rem;align-items:center}
+.stations button[aria-pressed=true]{border-color:var(--accent);background:#e3f2f6}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+/* Map marker: coloured disc + class text, so colour is never the only signal */
+.pin{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px #0006;font-weight:700;font-size:11px}
+.pin.sel{outline:3px solid #f2a900}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+td,th{padding:3px 4px;border-bottom:1px solid var(--line);text-align:left}
+td:nth-child(2){text-align:right;font-variant-numeric:tabular-nums}
+.badge{display:inline-block;padding:0 .4rem;border-radius:3px;font-size:.75rem;font-weight:600}
+.chartBox{position:relative;height:210px;margin-top:.75rem}
+.err{padding:1rem;background:#fde8e6;color:#8a1c12}
+footer{font-size:.75rem;color:var(--muted);padding:.5rem 1rem}
+@media (max-width:820px){main{grid-template-columns:1fr}#map{min-height:60vh}aside{max-height:none;border-left:0}}
+
+/* ---------- shared nav + notes ---------- */
+.brand{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;align-items:baseline}
+nav a{color:#cfe8ef;margin-right:1rem;text-decoration:none;padding:2px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{color:#fff;border-bottom-color:#f2a900}
+.note{margin:0;font-size:.8rem;color:var(--muted)}.note:empty{display:none}
+
+/* ---------- home page ---------- */
+.home{display:block;min-height:0}
+.home section,.hero{max-width:980px;margin:0 auto;padding:2rem 1.25rem}
+.hero{padding-top:3rem}
+.hero h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;margin:0 0 1rem;max-width:20ch}
+.hero p{max-width:62ch;font-size:1.1rem}
+.btn{display:inline-block;margin-top:.5rem;padding:.7rem 1.4rem;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none;font-weight:600}
+.btn:hover{background:#085a72}
+.facts{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;margin:2rem 0 0;padding:0;list-style:none}
+.facts b{display:block;font-size:1.8rem;line-height:1.1}
+.home h3{font-size:1.4rem;margin:0 0 .75rem}
+.home p,.home li{max-width:70ch}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1rem}
+.card{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px;padding:.9rem 1rem}
+.card h4{margin:0 0 .25rem;font-size:1.05rem}.card p{margin:.25rem 0;font-size:.92rem}
+.card .good{color:var(--muted);font-size:.85rem}
+.scroll{overflow-x:auto}
+.classes th,.classes td{border:1px solid var(--line);padding:.35rem .6rem;text-align:center}
+.classes th:first-child,.classes td:first-child{text-align:left}
+.classes thead th{color:#000}
+.cA{background:#1f78b4;color:#fff}.cB{background:#6bb36b}.cC{background:#f2d34f}.cD{background:#f08a3c}.cF{background:#b3261e;color:#fff}.cAC{background:linear-gradient(90deg,#1f78b4,#6bb36b,#f2d34f);color:#000;font-weight:600}
+.cAB{background:linear-gradient(90deg,#1f78b4,#6bb36b)}
+.uses{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1rem;align-items:start}
+.uses .pin{width:2.2rem;height:2.2rem;border-radius:50%;font-size:.9rem}
+.home footer,.home .foot{max-width:980px;margin:0 auto}

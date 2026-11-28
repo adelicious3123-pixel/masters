@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laguna Lake Water Quality Map</title>
+<!-- Leaflet (map) and Chart.js (charts) are loaded from CDNs -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><h1>Laguna Lake water quality</h1><nav aria-label="Main"><a href="index.html">Home</a> <a href="map.html" aria-current="page">Map</a></nav></div>
+  <!-- Controls: every change re-colours the map (see js/app.js → refresh()) -->
+  <div class="controls">
+    <label>Quarter <select id="selQuarter"></select></label>
+    <label>Period <select id="selPeriod"></select></label>
+    <label>Map layer <select id="selParam"></select></label>
+  </div>
+</header>
+<main>
+  <div id="map" role="application" aria-label="Map of Laguna Lake monitoring stations"></div>
+  <aside>
+    <p id="qNote" class="note" role="note"></p>
+    <section aria-labelledby="hLegend">
+      <h2 id="hLegend">DENR class for <span id="paramName"></span></h2>
+      <ul id="legend" class="legend"></ul>
+    </section>
+    <section aria-labelledby="hStations">
+      <h2 id="hStations">Stations</h2>
+      <!-- Keyboard-friendly alternative to clicking map markers -->
+      <ul id="stationList" class="stations"></ul>
+    </section>
+    <section id="detail" aria-live="polite" aria-labelledby="hDetail">
+      <h2 id="hDetail">Station details</h2>
+      <p id="detailHint">Select a station on the map or in the list.</p>
+      <div id="detailBody" hidden>
+        <h3 id="detailTitle"></h3>
+        <table id="detailTable"></table>
+        <div class="chartBox"><canvas id="chart" aria-label="Trend chart of the selected parameter" role="img"></canvas></div>
+      </div>
+    </section>
+  </aside>
+</main>
+<footer>Data: LLDA Quarterly Water Quality Monitoring Reports, transcribed to JSON for a class project. Classes follow DENR AO 2016-08 and 2021-19. Not an official LLDA product.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
